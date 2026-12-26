@@ -1,0 +1,14 @@
+PMO office Project Plan
+
+Project: DevOps PMO Tracking 
+
+objective:
+To manage office inventory and project activities.
+
+Tasks:
+1. Maintain office inventory records.
+2. Track project progress.
+3. Update project documents.
+4. Share updates using Github.
+
+Status: In Progress
